@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Race Session</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <div class="container">
+    <header>
+        <h1>Next Race Session</h1>
+    </header>
+    <main>
+        <section id="next-race-info">
+            <h2 id="race-name">Race Name: Loading...</h2>
+            <table id="drivers-table">
+                <tr><td colspan="2">Loading...</td></tr>
+                <thead>
+                    <tr>
+                        <th>Driver</th>
+                        <th>Car</th>
+                    </tr>
+                </thead>        
+                <tbody>
+                    <!-- Populated dynamically by next-race.js -->
+                </tbody>
+            </table>
+            <p id="paddock-message" class="paddock-message"></p> 
+        </section>
+        <button class="buttonWhite" onclick="history.back()">Back</button>
+    </main>
+    </div>  
+    <script src="/scripts/frontend/next-race.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

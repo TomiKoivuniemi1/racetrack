@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    background-image: url('race-track-flag1920.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #343a40;
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #343a40;
+}
+
+h2 {
+    text-align: center;
+}
+
+nav {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#race-status {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+#buttons-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    transition: background-color 0.2s ease;
+}
+
+button:active {
+    background-color: black;
+}
+
+button:disabled {
+    background-color: #cccccc;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+td, th {
+    padding: 8px;
+    text-align: right;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+@media (min-width: 600px) {
+    button {
+        padding: 20px;
+        font-size: 22px;
+    }
+}

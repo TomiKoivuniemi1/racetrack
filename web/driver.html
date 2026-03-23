@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Interface</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+
+    <main class="container">
+       
+        <h1>Driver Interface</h1>
+      
+        <div class="button-group">
+            <button onclick="window.location.href='/next-race'" class="buttonWhite">Next Race</button>
+            <button onclick="window.location.href='/race-countdown'" class="buttonWhite">Race Countdown</button>
+            <button onclick="window.location.href='/race-flags'" class="buttonWhite">Race Flags</button>
+        </div>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    background-image: url('race-track-flag1920.jpg'); /* Replace with the actual URL of your racing image */
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: auto;
+    max-width: 1000px;
+}
+
+
+/* Login Styles */
+.login-container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100px;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buttonWhite {
+    width: auto;
+    padding: 10px;
+    background-color:lightgray;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    color: white;
+    background-color: black;
+}
+
+.buttonWhite:hover {
+    color: white;
+    background-color: black;
+}
+
+/* Race Leaderboard Styles */
+
+.iframe-flags{
+     
+  
+    border-color: transparent;
+    
+   
+}
+
+
+.timer, .flag-status {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.leaderboard, .lap-times {
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.ads {
+    margin: 20px 0;
+}
+
+.ad-banner {
+    width: 100%;
+    max-width: 600px; /* or any other size that fits your design */
+    height: auto;
+}
+
+/*Drivers form*/
+#add-driver-form {
+    display: none;
+    transition: all 0.3s ease;
+}
+
+#add-driver-form.show {
+    display: block;
+}
+
+/* Styles for No Data Message in Leaderboard */
+.no-data-message {
+    text-align: center;
+    font-style: italic;
+    color: gray;
+    padding: 10px;
+    width: 100%; /* Ensures the message spans the full width of the table */
+    display: block;
+}
+
+/* Next Race Page Styling */
+#next-race-info {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+/* Drivers Table in Next Race Page */
+#drivers-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    text-align: center;
+}
+
+#drivers-table th, #drivers-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+#race-name {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}

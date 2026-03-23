@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Race Registration</title>
+    <link rel="stylesheet" href="/static/front-desk.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <header class="section">
+        <h1>Front-Desk <br>Race Registration</h1>
+    </header>
+    <br>
+    <main>
+        <section id="race-registration" class="container">
+            <form id="register-race-form" class="register-race-form" action="javascript:void(0)">
+                <!-- Error Message Display -->
+                <div id="form-errors" class="error-message"></div>
+
+                <table>
+                    <!-- Driver and Car Assignment -->
+                    <tr>
+                        <td colspan="4"><h3>Assign Drivers to Cars</h3></td>
+                    </tr>
+
+                    <!-- Driver-Car Rows -->
+                    <tr>
+                        <td><label for="driver-car1">Driver (Car 1):</label></td>
+                        <td><input type="text" id="driver-car1" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car1" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car2">Driver (Car 2):</label></td>
+                        <td><input type="text" id="driver-car2" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car2" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car3">Driver (Car 3):</label></td>
+                        <td><input type="text" id="driver-car3" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car3" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car4">Driver (Car 4):</label></td>
+                        <td><input type="text" id="driver-car4" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car4" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car5">Driver (Car 5):</label></td>
+                        <td><input type="text" id="driver-car5" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car5" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car6">Driver (Car 6):</label></td>
+                        <td><input type="text" id="driver-car6" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car6" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car7">Driver (Car 7):</label></td>
+                        <td><input type="text" id="driver-car7" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car7" placeholder="Car ID"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="driver-car8">Driver (Car 8):</label></td>
+                        <td><input type="text" id="driver-car8" placeholder="Driver Name"></td>
+                        <td><input type="text" id="car-car8" placeholder="Car ID"></td>
+                    </tr>
+                </table>
+                <br>
+                <button type="submit">Register Race</button>
+            </form>
+        </section>
+        <!-- Registered Races Section -->
+        <section id="registered-races-container">
+            <h2>Registered races appear down here:</h2>
+            <h2>(The race will be removed it starts)</h2>
+            <div id="registered-races">
+            </div>
+        </section>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/scripts/frontend/front-desk.js"></script>
+</body>
+</html>

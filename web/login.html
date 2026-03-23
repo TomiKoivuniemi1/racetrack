@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="static/styles.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <main>
+        <section class="login-container">
+            <h1>Login</h1>
+
+            <form id="login-form">
+                <label for="accessKey">Access Key:</label>
+                <input type="text" id="accessKey" name="accessKey" placeholder="Enter Access Key" required>
+                <br>
+                <br>
+                <button type="submit">Login</button>
+            </form>
+            
+            <div id="login-message" class="message"></div>
+        </section>
+    </main>
+
+    <script src="/scripts/frontend/login.js"></script> 
+    <script src="/socket.io/socket.io.js"></script>
+
+</body>
+</html>

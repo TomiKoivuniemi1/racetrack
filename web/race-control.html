@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Race Control</title>
+    <link rel="stylesheet" href="/static/race-control.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <main>
+        <!-- Session Information -->
+        <section id="session-info-container">
+            <h4 id="race-name">Waiting for races to be registered</h4>
+        </section>
+
+        <!-- Race Controls -->
+        <section id="race-controls" class="container">
+            <div id="countdown-timer" class="countdown-timer">00:30</div>
+
+            <!-- Control Buttons -->
+            <h2>Race Mode Controls</h2>
+            <button id="start-race" disabled>Start Race</button>
+            <button id="safe-mode" disabled>Safe Mode</button>
+            <button id="hazard-mode" disabled>Hazard Mode</button>
+            <button id="danger-mode" disabled>Danger Mode</button>
+            <button id="finish-race" disabled>Finish Race</button>
+            <button id="end-race">End Race</button>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/scripts/frontend/race-control.js"></script>
+</body>
+</html>

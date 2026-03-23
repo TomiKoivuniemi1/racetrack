@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lap-line Tracker</title>
+    <link rel="stylesheet" href="/static/lap-line-tracker.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <div id="app">
+        <div id="race-status" class="container">
+            <h1>Lap-line Tracker</h1>
+            <p>Countdown Timer: <span id="countdown-timer">00:00</span></p>
+        </div>        
+        <div id="buttons-container" aria-label="Lap Tracking Buttons">
+            <p id="loading-message">Waiting for driver names</p>
+        </div>
+        <div id="lap-times-section" class="container">
+            <h2>Lap Times</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Car Number</th>
+                        <th>Driver</th>
+                        <th>Lap Time</th>
+                    </tr>
+                </thead>
+                <tbody id="lap-times-table-body"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/scripts/frontend/lap-line-tracker.js"></script>
+</body>
+</html>

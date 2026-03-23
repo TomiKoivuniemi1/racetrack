@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    background-image: url('race-track-flag1920.jpg'); /* Replace with the actual URL of your racing image */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #343a40;
+}
+header {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+h1, h2, h3 {
+    color: #343a40;
+}
+nav {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: black;
+}
+section {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+table {
+    width: 50%;
+    border-collapse: collapse;
+     
+}
+table, th, td { 
+    border: none; 
+}
+
+td, th {
+    padding: 8px;
+    text-align: right; 
+}

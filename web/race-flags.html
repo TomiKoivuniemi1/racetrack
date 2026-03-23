@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+    <title>Flag Bearer</title>
+    <style>
+        html{
+            background-color:transparent;
+        }
+        body {
+            /*background-image: url('/static/race-track-flag1920.jpg');*/
+            background-size: cover;
+            background-repeat: no-repeat;
+            border-color: transparent;
+            border: none;
+        }
+
+        #gif-container {
+            text-align: center;
+            margin-top: 53px;
+        }
+
+        #gif-container img {
+            
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div id="gif-container">
+            <p>Loading...</p>
+        </div>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/scripts/frontend/race-flags.js"></script>
+</body>
+</html>

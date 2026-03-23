@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Race Status</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Race Status</h1>
+      </header>
+      
+      <section class="timer" aria-label="Race Timer">
+        <h2>Remaining Time</h2>
+        <p>Time Remaining: <span id="countdown-timer">30</span> seconds</p>
+      </section>
+
+      <section class="leaderboard" aria-label="Leaderboard">
+        <h2>Leaderboard</h2>
+        <table id="leaderboardTable">
+          <thead>
+            <tr>
+              <th>Position</th>
+              <th>Driver</th>
+              <th>Car</th>
+              <th>Fastest Lap Time</th>
+              <th>Current Lap</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <section class="race-status" aria-label="Race Status">
+        <h2>Race Status</h2>
+        <p id="race-status">Waiting for race...</p>
+      </section>
+
+      <button id="fullscreenBtn">Enter Full-Screen</button>
+    </div>
+
+    <iframe class="iframe-flags" src="race-flags.html" width="500" height="375"></iframe> 
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/scripts/frontend/leader-board.js"></script>
+  </body>
+</html>

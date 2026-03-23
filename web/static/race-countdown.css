@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#countdown-timer {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+#race-status-message {
+    font-size: 24px;
+    margin-top: 20px;
+}
